@@ -1,0 +1,78 @@
+/*
+ * @saniti/design — print styles for the Exposure Report PDF (and any printed page).
+ * Import after theme.css. Reports always print light, on A4, and must read correctly in greyscale.
+ */
+
+@page {
+  size: A4;
+  margin: 18mm 16mm 20mm;
+}
+
+@media print {
+  :root,
+  :root[data-theme="dark"] {
+    color-scheme: light;
+    --sn-paper: #ffffff;
+    --sn-surface: #ffffff;
+    --sn-sunken: #f3f3f0;
+    --sn-line: #d4d4cf;
+    --sn-line-strong: #8a909a;
+    --sn-ink: #000000;
+    --sn-ink-2: #222222;
+    --sn-muted: #4a4f59;
+    --sn-faint: #6b7280;
+    --sn-accent: #0e6e66;
+    --sn-accent-ink: #ffffff;
+    --sn-accent-soft: #e3f3f1;
+    --sn-danger: #b42318;
+    --sn-danger-soft: #fdeeec;
+    --sn-warning: #9a5b00;
+    --sn-warning-soft: #fdf3e1;
+    --sn-info: #1d5fb8;
+    --sn-info-soft: #eaf1fc;
+    --sn-success: #1e7a3c;
+    --sn-success-soft: #e8f5ec;
+    --sn-violet: #6b3fb8;
+    --sn-violet-soft: #f1ecfb;
+  }
+
+  html {
+    font-size: 10pt;
+    line-height: 1.45;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  h1, h2, h3 {
+    break-after: avoid;
+  }
+
+  table, figure, .sn-keep {
+    break-inside: avoid;
+  }
+
+  thead {
+    display: table-header-group; /* repeat table headers on every page */
+  }
+
+  tr {
+    break-inside: avoid;
+  }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+    color: var(--sn-muted);
+  }
+
+  .sn-no-print,
+  nav,
+  aside,
+  button {
+    display: none !important;
+  }
+
+  .sn-page-break {
+    break-before: page;
+  }
+}

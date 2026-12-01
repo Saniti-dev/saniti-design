@@ -1,0 +1,27 @@
+/*
+ * @saniti/design — self-hosted fonts (IBM Plex, SIL Open Font License 1.1, via Fontsource).
+ * No Google Fonts requests: no third-party calls from our pages (privacy product).
+ *
+ * Latin + Latin-ext (₹ U+20B9 lives in latin-ext) and Devanagari are loaded by unicode-range,
+ * so browsers only download a subset when a page actually uses those characters.
+ */
+
+/* Sans: variable weight 100–700 */
+@import "@fontsource-variable/ibm-plex-sans/wght.css";
+
+/* Devanagari (Hindi, Marathi, Nepali, ...) — matching Plex design */
+@import "@fontsource/ibm-plex-sans-devanagari/devanagari-400.css";
+@import "@fontsource/ibm-plex-sans-devanagari/devanagari-500.css";
+@import "@fontsource/ibm-plex-sans-devanagari/devanagari-600.css";
+
+/* Mono: identifiers, counts, labels */
+@import "@fontsource/ibm-plex-mono/latin-400.css";
+@import "@fontsource/ibm-plex-mono/latin-ext-400.css";
+@import "@fontsource/ibm-plex-mono/latin-500.css";
+@import "@fontsource/ibm-plex-mono/latin-ext-500.css";
+
+/*
+ * Other scheduled languages (Bengali, Tamil, Telugu, Gujarati, Kannada, Malayalam, Gurmukhi, Odia, ...):
+ * not bundled. Apps that render notices in those scripts import the matching Noto Sans package
+ * (e.g. @fontsource/noto-sans-tamil) on that page only. See DESIGN.md → Languages.
+ */
