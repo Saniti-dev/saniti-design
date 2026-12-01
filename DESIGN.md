@@ -24,7 +24,8 @@ Saniti touches the most sensitive data a company has. The interface should feel 
 
 ## 2. Voice
 
-- Plain, specific, calm. Short sentences. Write for a CTO who will check our claims.
+- Plain, specific, calm. Short sentences. Every claim must survive a sceptical CTO checking it.
+- **Write for the least technical person who will read it.** Marketing pages are plain language with no technical terms (founders, compliance leads and lawyers buy Saniti). The dashboard can show technical identifiers, but always next to a plain label.
 - **British/Indian English spelling:** organisation, anonymise, colour, licence (noun).
 - Say what happens, with numbers: "412,000 rows in `public.users` hold phone numbers" not "Your data is at risk!".
 - **Never** say Saniti "certifies" or makes anyone "DPDP compliant". We find, fix, and keep evidence. No certification exists.
@@ -267,7 +268,7 @@ Placeholder until a mark is designed: the word **saniti** in lowercase IBM Plex 
 | Primary action | "Get a free DPDP Exposure Scan" | contextual (one per view) |
 | Theme | follows OS | follows OS, user can override |
 | Motion | none beyond hover | none beyond hover/menus |
-| Imagery | real product UI (screenshots rendered from the dashboard with synthetic data), architecture diagrams in hairline style | none |
+| Imagery | plain-language product cards with made-up numbers, icon tiles, hairline diagrams; no code or terminal output | none |
 
 ---
 
