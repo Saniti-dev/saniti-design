@@ -49,6 +49,9 @@ const pairs = [
   ['faint', 'surface', UI],
   ['line-strong', 'surface', UI],
   ['focus', 'paper', UI],
+  ['inverse-ink', 'inverse', TEXT],
+  ['inverse-muted', 'inverse', TEXT],
+  ['inverse-accent', 'inverse', TEXT],
 ]
 
 const themes = {

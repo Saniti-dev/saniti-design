@@ -1,6 +1,6 @@
 {
   "name": "@saniti/design",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Saniti design system: tokens, fonts, print styles and DESIGN.md",
   "license": "UNLICENSED",
   "type": "module",

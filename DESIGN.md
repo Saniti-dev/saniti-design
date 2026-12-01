@@ -14,7 +14,7 @@ Saniti touches the most sensitive data a company has. The interface should feel 
 
 1. **Exact over impressive.** Show real counts, real identifiers, real states. No decorative charts, no vague "risk scores" without the numbers behind them.
 2. **Structure with lines, not boxes.** Hairline rules, aligned columns and whitespace carry the layout. Shadows only for things that float (menus, dialogs).
-3. **One accent, used sparingly.** Teal marks the primary action and the current location. Everything else is ink on paper. Semantic colours appear only when they mean something.
+3. **One accent, used sparingly.** Saffron marks the primary action and the current location. Everything else is ink on paper. Semantic colours appear only when they mean something.
 4. **Data is set in mono.** Anything a machine produced (table and column names, paths, hashes, IDs, PII type codes) is monospaced, so readers can tell data from prose at a glance.
 5. **Never alarm, always inform.** We describe exposure plainly. Red is for destructive actions and real failures, not for marketing fear.
 
@@ -77,29 +77,41 @@ All colours are tokens. Apps never use raw hex or Tailwind's default palette (`b
 
 | Token | Light | Dark | Use |
 |---|---|---|---|
-| `paper` | `#FAFAF8` | `#0B0F16` | page background |
-| `surface` | `#FFFFFF` | `#10151E` | cards, tables, inputs, sidebar |
-| `sunken` | `#F3F3F0` | `#080B10` | table header row, code blocks, wells |
-| `line` | `#E4E4E0` | `#222A36` | hairlines, card borders, row dividers |
-| `line-strong` | `#8A909A` | `#5F6879` | input/checkbox borders (must be visible) |
-| `ink` | `#0B1220` | `#E7E9EE` | primary text |
-| `ink-2` | `#3A4252` | `#C2C7D0` | secondary text |
-| `muted` | `#5E6675` | `#9199A6` | labels, captions, metadata |
-| `faint` | `#8A909C` | `#6B7280` | placeholders, disabled. **Never for readable text.** |
+| `paper` | `#FAF8F4` | `#12100D` | page background (warm ledger paper) |
+| `surface` | `#FFFFFF` | `#1A1713` | cards, tables, inputs, sidebar |
+| `sunken` | `#F2EFE9` | `#0C0A08` | table header row, code blocks, wells |
+| `line` | `#E6E1D8` | `#2D2822` | hairlines, card borders, row dividers |
+| `line-strong` | `#8C847A` | `#6E655B` | input/checkbox borders (must be visible) |
+| `ink` | `#111111` | `#F3EFE9` | primary text |
+| `ink-2` | `#3D3833` | `#D0C9BF` | secondary text |
+| `muted` | `#665F57` | `#A59C90` | labels, captions, metadata |
+| `faint` | `#8F877D` | `#7C7368` | placeholders, disabled. **Never for readable text.** |
 
-### Brand
+### Brand: saffron
 
 | Token | Light | Dark | Use |
 |---|---|---|---|
-| `accent` | `#0E6E66` | `#3CC2B4` | primary button, links, active nav, focus ring |
-| `accent-ink` | `#FFFFFF` | `#04201D` | text on `accent` |
-| `accent-soft` | `#E3F3F1` | `#0C2522` | selected row, active nav background |
+| `accent` | `#C2410C` | `#FB923C` | primary button, links, active nav, focus ring |
+| `accent-ink` | `#FFFFFF` | `#1F0D02` | text on `accent` |
+| `accent-soft` | `#FDEEE4` | `#2B1709` | selected row, active nav background |
 
-Teal: clean, technical, and distinct from the blue of most security vendors and the green of "compliant" ticks. One primary button per view.
+Saffron: warm, Indian, and unmistakable in a market of blue security brands and green "compliant" ticks. It is a **signal**, not a fill: one primary button per view, links, the current location, and small highlights. Never large saffron backgrounds, never saffron body text.
+
+### Inverse bands
+
+| Token | Light | Dark | Use |
+|---|---|---|---|
+| `inverse` | `#1A1410` | `#221D18` | warm-black emphasis sections on the landing site |
+| `inverse-ink` | `#FAF8F4` | `#F3EFE9` | text on `inverse` |
+| `inverse-muted` | `#B8AEA2` | `#B3AA9E` | secondary text on `inverse` |
+| `inverse-accent` | `#FB923C` | `#FB923C` | saffron on `inverse` (eyebrows, numbers, links) |
+| `inverse-line` | `#3A3029` | `#3A3029` | hairlines on `inverse` |
+
+At most two inverse bands per page (e.g. the deadline and the final call to action). The dashboard doesn't use them. They print as plain light sections.
 
 ### Semantic
 
-Each has a strong colour (text, icons, borders) and a `-soft` background for badges and banners. Text in the strong colour on its soft background passes AA.
+Each has a strong colour (text, icons, borders) and a `-soft` background for badges and banners. Text in the strong colour on its soft background passes AA. **Danger is crimson (hue ≈345°) and warning is ochre (≈46°)**, deliberately about 30° either side of the saffron accent (≈17°), so a primary button never reads as an error or a warning.
 
 | Token | Meaning |
 |---|---|

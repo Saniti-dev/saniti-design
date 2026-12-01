@@ -5,7 +5,7 @@ Design system for [Saniti](https://saniti.dev): tokens, fonts and print styles f
 ## Install
 
 ```sh
-npm install github:Saniti-dev/saniti-design#v0.1.0
+npm install github:Saniti-dev/saniti-design#v0.2.0
 ```
 
 ```css
