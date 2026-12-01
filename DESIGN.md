@@ -164,7 +164,7 @@ The five legacy-data actions (product brief §6.2) always appear as **label + ic
 
 ## 7. Components
 
-Built on shadcn/ui (Radix primitives) in the dashboard, restyled with these tokens. Landing reuses the same patterns.
+Shared components live in this package (`@saniti/design/components`): `Button`, `Badge`, `PiiBadge`, `StatusDot`, `ActionLabel`, `Field` + `TextInput`/`Select`/`Textarea`/`Checkbox`, `Card`, `Banner`, `EmptyState`, `FindingsTable`. See them all in the playground (`npm run dev`). Complex interactive pieces (menus, dialogs, comboboxes) come from shadcn/ui (Radix) in the dashboard, restyled with these tokens, and move here once a second app needs them.
 
 - **Buttons:** heights 32px (dashboard default) / 40px (landing, dialogs). Variants: `primary` (accent fill), `secondary` (surface + `line-strong` border), `ghost` (text only), `danger` (danger fill; only for irreversible actions and always behind a confirmation that names the thing being destroyed).
 - **Inputs:** 32px, `surface` fill, `line-strong` border, `rounded`. Label above (`text-sm` 500), help text below (`text-xs` muted), error text in `danger` with an icon.

@@ -11,6 +11,9 @@
  * Run `npm run check` after changing any colour: every text pair must stay WCAG AA.
  */
 
+/* Let Tailwind see the classes used by @saniti/design components (node_modules is not scanned by default). */
+@source "./components";
+
 /* ---------- Light (default) ---------- */
 :root {
   color-scheme: light;
