@@ -18,115 +18,115 @@
 :root {
   color-scheme: light;
 
-  /* Neutrals: warm ledger paper, near-black ink */
-  --sn-paper: #faf8f4;      /* page background */
+  /* Neutrals: near-neutral grey paper, graphite ink */
+  --sn-paper: #f8f9fa;      /* page background */
   --sn-surface: #ffffff;    /* cards, tables, inputs */
-  --sn-sunken: #f2efe9;     /* table header, code, wells */
-  --sn-line: #e6e1d8;       /* hairlines, borders */
-  --sn-line-strong: #8c847a; /* input + control borders (3:1, WCAG 1.4.11) */
-  --sn-ink: #111111;        /* primary text */
-  --sn-ink-2: #3d3833;      /* secondary text */
-  --sn-muted: #665f57;      /* labels, captions (AA) */
-  --sn-faint: #8f877d;      /* placeholders, disabled only (not AA for body text) */
+  --sn-sunken: #f0f2f5;     /* table header, code, wells */
+  --sn-line: #e1e5ea;       /* hairlines, borders */
+  --sn-line-strong: #808a97; /* input + control borders (3:1, WCAG 1.4.11) */
+  --sn-ink: #111827;        /* primary text */
+  --sn-ink-2: #333d4b;      /* secondary text */
+  --sn-muted: #5a6472;      /* labels, captions (AA) */
+  --sn-faint: #8c95a1;      /* placeholders, disabled only (not AA for body text) */
 
-  /* Brand: saffron */
-  --sn-accent: #c2410c;
+  /* Brand: steel blue */
+  --sn-accent: #2b5590;
   --sn-accent-ink: #ffffff;
-  --sn-accent-soft: #fdeee4;
+  --sn-accent-soft: #eaf0f8;
 
-  /* Semantic. Danger is crimson and warning is ochre so neither reads as the saffron accent. */
+  /* Semantic. Info is cyan so it never reads as the blue accent. */
   --sn-danger: #b4123a;
   --sn-danger-soft: #fce8ec;
   --sn-warning: #7f6200;
   --sn-warning-soft: #fbf3d9;
-  --sn-info: #1d5fb8;
-  --sn-info-soft: #eaf1fc;
+  --sn-info: #0e7490;
+  --sn-info-soft: #e3f4f8;
   --sn-success: #1e7a3c;
   --sn-success-soft: #e8f5ec;
   --sn-violet: #6b3fb8;
   --sn-violet-soft: #f1ecfb;
 
-  /* Inverse: warm-black bands for emphasis sections (landing) */
-  --sn-inverse: #1a1410;
-  --sn-inverse-ink: #faf8f4;
-  --sn-inverse-muted: #b8aea2;
-  --sn-inverse-accent: #fb923c;
-  --sn-inverse-line: #3a3029;
+  /* Inverse: graphite bands for emphasis sections (landing) */
+  --sn-inverse: #121820;
+  --sn-inverse-ink: #f8f9fa;
+  --sn-inverse-muted: #a7afba;
+  --sn-inverse-accent: #8fb3e8;
+  --sn-inverse-line: #2a313c;
 
-  --sn-focus: #c2410c;
-  --sn-overlay: rgb(17 17 17 / 0.4);
-  --sn-shadow-overlay: 0 8px 24px rgb(26 20 16 / 0.12), 0 1px 2px rgb(26 20 16 / 0.08);
+  --sn-focus: #2b5590;
+  --sn-overlay: rgb(17 24 39 / 0.4);
+  --sn-shadow-overlay: 0 8px 24px rgb(17 24 39 / 0.12), 0 1px 2px rgb(17 24 39 / 0.08);
 }
 
 /* ---------- Dark ---------- */
 @media screen and (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --sn-paper: #12100d;
-    --sn-surface: #1a1713;
-    --sn-sunken: #0c0a08;
-    --sn-line: #2d2822;
-    --sn-line-strong: #6e655b;
-    --sn-ink: #f3efe9;
-    --sn-ink-2: #d0c9bf;
-    --sn-muted: #a59c90;
-    --sn-faint: #7c7368;
-    --sn-accent: #fb923c;
-    --sn-accent-ink: #1f0d02;
-    --sn-accent-soft: #2b1709;
+    --sn-paper: #0e1116;
+    --sn-surface: #151920;
+    --sn-sunken: #090b0e;
+    --sn-line: #262c35;
+    --sn-line-strong: #646e7c;
+    --sn-ink: #eef0f3;
+    --sn-ink-2: #cbd0d7;
+    --sn-muted: #9aa3ae;
+    --sn-faint: #737c88;
+    --sn-accent: #7fa7dc;
+    --sn-accent-ink: #0a1424;
+    --sn-accent-soft: #142033;
     --sn-danger: #fb7193;
     --sn-danger-soft: #2c1218;
     --sn-warning: #e9c142;
     --sn-warning-soft: #2a2309;
-    --sn-info: #6aa6f8;
-    --sn-info-soft: #0f1c30;
+    --sn-info: #22d3ee;
+    --sn-info-soft: #082a33;
     --sn-success: #4ade80;
     --sn-success-soft: #0d2416;
     --sn-violet: #b69cf5;
     --sn-violet-soft: #1e1830;
-    --sn-focus: #fb923c;
-    --sn-inverse: #221d18;
-    --sn-inverse-ink: #f3efe9;
-    --sn-inverse-muted: #b3aa9e;
-    --sn-inverse-accent: #fb923c;
-    --sn-inverse-line: #3a3029;
+    --sn-focus: #7fa7dc;
+    --sn-inverse: #181e27;
+    --sn-inverse-ink: #eef0f3;
+    --sn-inverse-muted: #a7afba;
+    --sn-inverse-accent: #8fb3e8;
+    --sn-inverse-line: #2a313c;
     --sn-overlay: rgb(0 0 0 / 0.6);
-    --sn-shadow-overlay: 0 8px 24px rgb(0 0 0 / 0.5), 0 0 0 1px #2d2822;
+    --sn-shadow-overlay: 0 8px 24px rgb(0 0 0 / 0.5), 0 0 0 1px #262c35;
   }
 }
 
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --sn-paper: #12100d;
-  --sn-surface: #1a1713;
-  --sn-sunken: #0c0a08;
-  --sn-line: #2d2822;
-  --sn-line-strong: #6e655b;
-  --sn-ink: #f3efe9;
-  --sn-ink-2: #d0c9bf;
-  --sn-muted: #a59c90;
-  --sn-faint: #7c7368;
-  --sn-accent: #fb923c;
-  --sn-accent-ink: #1f0d02;
-  --sn-accent-soft: #2b1709;
+  --sn-paper: #0e1116;
+  --sn-surface: #151920;
+  --sn-sunken: #090b0e;
+  --sn-line: #262c35;
+  --sn-line-strong: #646e7c;
+  --sn-ink: #eef0f3;
+  --sn-ink-2: #cbd0d7;
+  --sn-muted: #9aa3ae;
+  --sn-faint: #737c88;
+  --sn-accent: #7fa7dc;
+  --sn-accent-ink: #0a1424;
+  --sn-accent-soft: #142033;
   --sn-danger: #fb7193;
   --sn-danger-soft: #2c1218;
   --sn-warning: #e9c142;
   --sn-warning-soft: #2a2309;
-  --sn-info: #6aa6f8;
-  --sn-info-soft: #0f1c30;
+  --sn-info: #22d3ee;
+  --sn-info-soft: #082a33;
   --sn-success: #4ade80;
   --sn-success-soft: #0d2416;
   --sn-violet: #b69cf5;
   --sn-violet-soft: #1e1830;
-  --sn-focus: #fb923c;
-  --sn-inverse: #221d18;
-  --sn-inverse-ink: #f3efe9;
-  --sn-inverse-muted: #b3aa9e;
-  --sn-inverse-accent: #fb923c;
-  --sn-inverse-line: #3a3029;
+  --sn-focus: #7fa7dc;
+  --sn-inverse: #181e27;
+  --sn-inverse-ink: #eef0f3;
+  --sn-inverse-muted: #a7afba;
+  --sn-inverse-accent: #8fb3e8;
+  --sn-inverse-line: #2a313c;
   --sn-overlay: rgb(0 0 0 / 0.6);
-  --sn-shadow-overlay: 0 8px 24px rgb(0 0 0 / 0.5), 0 0 0 1px #2d2822;
+  --sn-shadow-overlay: 0 8px 24px rgb(0 0 0 / 0.5), 0 0 0 1px #262c35;
 }
 
 /* `dark:` utilities follow an explicit data-theme="dark". Prefer tokens; use dark: only for rare exceptions. */

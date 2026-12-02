@@ -1,6 +1,6 @@
 # 0002 — Saffron accent and warm neutrals
 
-- Status: accepted
+- Status: superseded by 0003
 - Date: 2026-12-01
 - Supersedes the colour part of 0001
 

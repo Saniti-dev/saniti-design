@@ -16,7 +16,7 @@ Edit `src/theme.css` or a component in `src/components/`, watch it change, run `
 ## Install in an app
 
 ```sh
-npm install github:Saniti-dev/saniti-design#v0.3.1
+npm install github:Saniti-dev/saniti-design#v0.4.0
 ```
 
 ```css

@@ -56,10 +56,10 @@ const brand: SwatchSpec[] = [
 ];
 
 const inverse: SwatchSpec[] = [
-  { token: "inverse", use: "Warm-black band background" },
+  { token: "inverse", use: "Graphite band background" },
   { token: "inverse-ink", use: "Text on inverse", on: "inverse" },
   { token: "inverse-muted", use: "Secondary text on inverse", on: "inverse" },
-  { token: "inverse-accent", use: "Saffron on inverse", on: "inverse" },
+  { token: "inverse-accent", use: "Blue on inverse", on: "inverse" },
   { token: "inverse-line", use: "Hairlines on inverse" },
 ];
 
@@ -129,7 +129,7 @@ export function Specimen() {
               {[
                 ["Exact over impressive", "Real counts, real identifiers, real states. No vague scores."],
                 ["Lines, not boxes", "Hairlines and alignment carry structure. Shadows only for things that float."],
-                ["One accent, sparingly", "Saffron marks the primary action and where you are. The rest is ink on paper."],
+                ["One accent, sparingly", "Signal blue marks the primary action and where you are. The rest is ink on paper."],
                 ["Data is set in mono", "Anything a machine produced is monospaced, so data never blends into prose."],
                 ["Inform, never alarm", "Red means destructive or failed, not 'scary'. We state facts plainly."],
               ].map(([title, body], i) => (

@@ -9,7 +9,7 @@ Saniti needs one visual language across a marketing site, a data-dense dashboard
 
 ## Decision
 
-1. **Direction: "precise instrument".** Neutral warm paper, near-black ink, one accent (teal at first; saffron since 0002), hairline structure, mono for machine data. Chosen over an editorial serif style and a dark dev-tool style.
+1. **Direction: "precise instrument".** Neutral warm paper, near-black ink, one accent (teal at first, saffron in 0002, steel blue since 0003), hairline structure, mono for machine data. Chosen over an editorial serif style and a dark dev-tool style.
 2. **Typeface: IBM Plex** (Sans variable, Sans Devanagari, Mono), self-hosted via Fontsource.
 3. **Distribution:** this repo is public and installed by apps as a git dependency pinned to a tag (`github:Saniti-dev/saniti-design#vX.Y.Z`); lockfiles pin the exact commit.
 
