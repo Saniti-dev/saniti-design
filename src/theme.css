@@ -18,115 +18,115 @@
 :root {
   color-scheme: light;
 
-  /* Neutrals: near-neutral grey paper, graphite ink */
-  --sn-paper: #f8f9fa;      /* page background */
+  /* Neutrals: cool paper and navy ink from the mark */
+  --sn-paper: #f6f8f9;      /* page background */
   --sn-surface: #ffffff;    /* cards, tables, inputs */
-  --sn-sunken: #f0f2f5;     /* table header, code, wells */
-  --sn-line: #e1e5ea;       /* hairlines, borders */
-  --sn-line-strong: #808a97; /* input + control borders (3:1, WCAG 1.4.11) */
-  --sn-ink: #111827;        /* primary text */
-  --sn-ink-2: #333d4b;      /* secondary text */
-  --sn-muted: #5a6472;      /* labels, captions (AA) */
-  --sn-faint: #8c95a1;      /* placeholders, disabled only (not AA for body text) */
+  --sn-sunken: #edf2f4;     /* table header, code, wells */
+  --sn-line: #dce5e8;       /* hairlines, borders */
+  --sn-line-strong: #778a92; /* input + control borders (3:1, WCAG 1.4.11) */
+  --sn-ink: #091f38;        /* primary text */
+  --sn-ink-2: #294158;      /* secondary text */
+  --sn-muted: #536879;      /* labels, captions (AA) */
+  --sn-faint: #82949f;      /* placeholders, disabled only (not AA for body text) */
 
-  /* Brand: steel blue */
-  --sn-accent: #2b5590;
+  /* Brand: a readable teal companion to the logo's #00aaa5 */
+  --sn-accent: #006d6a;
   --sn-accent-ink: #ffffff;
-  --sn-accent-soft: #eaf0f8;
+  --sn-accent-soft: #e2f3f1;
 
-  /* Semantic. Info is cyan so it never reads as the blue accent. */
+  /* Semantic. Info is blue so it stays distinct from the teal accent. */
   --sn-danger: #b4123a;
   --sn-danger-soft: #fce8ec;
   --sn-warning: #7f6200;
   --sn-warning-soft: #fbf3d9;
-  --sn-info: #0e7490;
-  --sn-info-soft: #e3f4f8;
+  --sn-info: #2c6097;
+  --sn-info-soft: #e8f0f9;
   --sn-success: #1e7a3c;
   --sn-success-soft: #e8f5ec;
   --sn-violet: #6b3fb8;
   --sn-violet-soft: #f1ecfb;
 
-  /* Inverse: graphite bands for emphasis sections (landing) */
-  --sn-inverse: #121820;
-  --sn-inverse-ink: #f8f9fa;
-  --sn-inverse-muted: #a7afba;
-  --sn-inverse-accent: #8fb3e8;
-  --sn-inverse-line: #2a313c;
+  /* Inverse: the logo navy with its original teal */
+  --sn-inverse: #091f38;
+  --sn-inverse-ink: #f6f8f9;
+  --sn-inverse-muted: #a7bac5;
+  --sn-inverse-accent: #00aaa5;
+  --sn-inverse-line: #294158;
 
-  --sn-focus: #2b5590;
-  --sn-overlay: rgb(17 24 39 / 0.4);
-  --sn-shadow-overlay: 0 8px 24px rgb(17 24 39 / 0.12), 0 1px 2px rgb(17 24 39 / 0.08);
+  --sn-focus: #006d6a;
+  --sn-overlay: rgb(9 31 56 / 0.4);
+  --sn-shadow-overlay: 0 8px 24px rgb(9 31 56 / 0.12), 0 1px 2px rgb(9 31 56 / 0.08);
 }
 
 /* ---------- Dark ---------- */
 @media screen and (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --sn-paper: #0e1116;
-    --sn-surface: #151920;
-    --sn-sunken: #090b0e;
-    --sn-line: #262c35;
-    --sn-line-strong: #646e7c;
-    --sn-ink: #eef0f3;
-    --sn-ink-2: #cbd0d7;
-    --sn-muted: #9aa3ae;
-    --sn-faint: #737c88;
-    --sn-accent: #7fa7dc;
-    --sn-accent-ink: #0a1424;
-    --sn-accent-soft: #142033;
+    --sn-paper: #0b1824;
+    --sn-surface: #122437;
+    --sn-sunken: #07131e;
+    --sn-line: #263b4c;
+    --sn-line-strong: #647d8c;
+    --sn-ink: #f3f7f7;
+    --sn-ink-2: #cddce1;
+    --sn-muted: #a2b5bd;
+    --sn-faint: #718995;
+    --sn-accent: #5dd4cd;
+    --sn-accent-ink: #062727;
+    --sn-accent-soft: #103b40;
     --sn-danger: #fb7193;
     --sn-danger-soft: #2c1218;
     --sn-warning: #e9c142;
     --sn-warning-soft: #2a2309;
-    --sn-info: #22d3ee;
-    --sn-info-soft: #082a33;
+    --sn-info: #8bb8ed;
+    --sn-info-soft: #122d47;
     --sn-success: #4ade80;
     --sn-success-soft: #0d2416;
     --sn-violet: #b69cf5;
     --sn-violet-soft: #1e1830;
-    --sn-focus: #7fa7dc;
-    --sn-inverse: #181e27;
-    --sn-inverse-ink: #eef0f3;
-    --sn-inverse-muted: #a7afba;
-    --sn-inverse-accent: #8fb3e8;
-    --sn-inverse-line: #2a313c;
+    --sn-focus: #5dd4cd;
+    --sn-inverse: #091f38;
+    --sn-inverse-ink: #f3f7f7;
+    --sn-inverse-muted: #a7bac5;
+    --sn-inverse-accent: #00aaa5;
+    --sn-inverse-line: #294158;
     --sn-overlay: rgb(0 0 0 / 0.6);
-    --sn-shadow-overlay: 0 8px 24px rgb(0 0 0 / 0.5), 0 0 0 1px #262c35;
+    --sn-shadow-overlay: 0 8px 24px rgb(0 0 0 / 0.5), 0 0 0 1px #263b4c;
   }
 }
 
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --sn-paper: #0e1116;
-  --sn-surface: #151920;
-  --sn-sunken: #090b0e;
-  --sn-line: #262c35;
-  --sn-line-strong: #646e7c;
-  --sn-ink: #eef0f3;
-  --sn-ink-2: #cbd0d7;
-  --sn-muted: #9aa3ae;
-  --sn-faint: #737c88;
-  --sn-accent: #7fa7dc;
-  --sn-accent-ink: #0a1424;
-  --sn-accent-soft: #142033;
+  --sn-paper: #0b1824;
+  --sn-surface: #122437;
+  --sn-sunken: #07131e;
+  --sn-line: #263b4c;
+  --sn-line-strong: #647d8c;
+  --sn-ink: #f3f7f7;
+  --sn-ink-2: #cddce1;
+  --sn-muted: #a2b5bd;
+  --sn-faint: #718995;
+  --sn-accent: #5dd4cd;
+  --sn-accent-ink: #062727;
+  --sn-accent-soft: #103b40;
   --sn-danger: #fb7193;
   --sn-danger-soft: #2c1218;
   --sn-warning: #e9c142;
   --sn-warning-soft: #2a2309;
-  --sn-info: #22d3ee;
-  --sn-info-soft: #082a33;
+  --sn-info: #8bb8ed;
+  --sn-info-soft: #122d47;
   --sn-success: #4ade80;
   --sn-success-soft: #0d2416;
   --sn-violet: #b69cf5;
   --sn-violet-soft: #1e1830;
-  --sn-focus: #7fa7dc;
-  --sn-inverse: #181e27;
-  --sn-inverse-ink: #eef0f3;
-  --sn-inverse-muted: #a7afba;
-  --sn-inverse-accent: #8fb3e8;
-  --sn-inverse-line: #2a313c;
+  --sn-focus: #5dd4cd;
+  --sn-inverse: #091f38;
+  --sn-inverse-ink: #f3f7f7;
+  --sn-inverse-muted: #a7bac5;
+  --sn-inverse-accent: #00aaa5;
+  --sn-inverse-line: #294158;
   --sn-overlay: rgb(0 0 0 / 0.6);
-  --sn-shadow-overlay: 0 8px 24px rgb(0 0 0 / 0.5), 0 0 0 1px #262c35;
+  --sn-shadow-overlay: 0 8px 24px rgb(0 0 0 / 0.5), 0 0 0 1px #263b4c;
 }
 
 /* `dark:` utilities follow an explicit data-theme="dark". Prefer tokens; use dark: only for rare exceptions. */

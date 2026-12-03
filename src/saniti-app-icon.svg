@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="750" viewBox="0 0 750 750" role="img" aria-labelledby="title desc">
+  <title id="title">Saniti app icon</title>
+  <desc id="desc">A white and teal S-shaped mark with pixel squares on a rounded navy square.</desc>
+  <rect width="750" height="750" rx="169" fill="#091F38"/>
+  <g fill="#FFFFFF">
+    <rect x="205" y="155" width="40" height="39" rx="2"/>
+    <rect x="159" y="209" width="37" height="37" rx="2"/>
+    <rect x="217" y="226" width="39" height="39" rx="2"/>
+    <rect x="276" y="182" width="37" height="37" rx="2"/>
+    <path d="M 411 186 H 554 V 228 C 554 265 524 295 488 295 H 350 C 334 295 323 307 323 323 L 324 415 H 283 C 240 415 206 384 206 346 C 206 324 216 308 237 294 L 370 202 C 386 191 395 186 411 186 Z"/>
+  </g>
+  <g fill="#00AAA5">
+    <path d="M 405 341 H 431 C 487 341 523 368 523 407 C 523 431 512 449 490 464 L 348 562 C 335 571 323 573 306 573 H 172 V 532 C 172 494 201 463 241 463 H 373 C 393 463 405 451 405 434 Z"/>
+    <rect x="528" y="475" width="49" height="48" rx="2"/>
+    <rect x="464" y="521" width="49" height="48" rx="2"/>
+  </g>
+</svg>

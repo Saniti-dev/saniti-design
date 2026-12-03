@@ -1,6 +1,6 @@
 {
   "name": "@saniti/design",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Saniti design system: tokens, fonts, print styles and DESIGN.md",
   "license": "UNLICENSED",
   "type": "module",
@@ -12,6 +12,7 @@
     "./theme.css": "./src/theme.css",
     "./fonts.css": "./src/fonts.css",
     "./print.css": "./src/print.css",
+    "./saniti-app-icon.svg": "./src/saniti-app-icon.svg",
     "./DESIGN.md": "./DESIGN.md",
     "./components": "./src/components/index.ts"
   },

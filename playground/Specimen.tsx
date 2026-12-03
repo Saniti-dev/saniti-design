@@ -19,10 +19,12 @@ import {
   TextInput,
 } from "../src/components";
 import pkg from "../package.json";
+import logoUrl from "../src/saniti-app-icon.svg";
 import { Swatches, type SwatchSpec } from "./Swatches";
 import { ThemeSwitcher } from "./ThemeSwitcher";
 
 const sections = [
+  ["preview", "Site preview"],
   ["principles", "Principles"],
   ["type", "Typography"],
   ["colour", "Colour"],
@@ -56,10 +58,10 @@ const brand: SwatchSpec[] = [
 ];
 
 const inverse: SwatchSpec[] = [
-  { token: "inverse", use: "Graphite band background" },
+  { token: "inverse", use: "Logo navy band background" },
   { token: "inverse-ink", use: "Text on inverse", on: "inverse" },
   { token: "inverse-muted", use: "Secondary text on inverse", on: "inverse" },
-  { token: "inverse-accent", use: "Blue on inverse", on: "inverse" },
+  { token: "inverse-accent", use: "Logo teal on inverse", on: "inverse" },
   { token: "inverse-line", use: "Hairlines on inverse" },
 ];
 
@@ -93,6 +95,7 @@ export function Specimen() {
       <header className="sticky top-0 z-10 border-b border-line bg-paper/90 backdrop-blur-sm">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-6 py-3">
           <div className="flex items-center gap-3">
+            <img src={logoUrl} alt="" className="size-8" />
             <span className="text-lg font-semibold tracking-tight">saniti</span>
             <Badge tone="accent">design v{pkg.version}</Badge>
           </div>
@@ -124,12 +127,46 @@ export function Specimen() {
             </p>
           </div>
 
+          <Section id="preview" title="Site preview" intro="The mark, text, actions and emphasis band together. Switch light and dark above to compare.">
+            <div className="overflow-hidden rounded-md border border-line bg-surface">
+              <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line px-6 py-4">
+                <div className="flex items-center gap-2.5">
+                  <img src={logoUrl} alt="Saniti" className="size-9" />
+                  <span className="text-lg font-semibold tracking-tight text-ink">saniti</span>
+                </div>
+                <span className="text-sm text-muted">Product&nbsp;&nbsp; How it works&nbsp;&nbsp; About</span>
+              </div>
+              <div className="grid gap-8 px-6 py-12 sm:px-10 sm:py-16 lg:grid-cols-[1.3fr_1fr] lg:items-center">
+                <div>
+                  <p className="label-mono text-accent">Know where personal data lives</p>
+                  <h3 className="mt-3 max-w-xl text-4xl font-semibold tracking-tight text-balance text-ink sm:text-5xl">Find it. Fix it. Keep the proof.</h3>
+                  <p className="mt-5 max-w-prose text-base text-ink-2">See what personal data you hold, act on what needs attention, and keep a clear record of every change.</p>
+                  <div className="mt-7 flex flex-wrap gap-3">
+                    <Button icon={<ArrowRight aria-hidden size={16} strokeWidth={1.5} />}>Get an exposure scan</Button>
+                    <Button variant="secondary">See how it works</Button>
+                  </div>
+                </div>
+                <div className="rounded-md border border-line bg-paper p-5">
+                  <p className="label-mono">Exposure overview</p>
+                  <p className="mt-4 text-3xl font-semibold text-ink">12 <span className="text-sm font-normal text-muted">data sources scanned</span></p>
+                  <div className="mt-4 border-t border-line py-3 text-sm text-ink-2">9 sources have a retention rule <Badge tone="success">Verified</Badge></div>
+                  <div className="border-t border-line pt-3 text-sm text-ink-2">3 sources need review <Badge tone="warning">Review</Badge></div>
+                </div>
+              </div>
+              <div className="bg-inverse px-6 py-8 text-inverse-ink sm:px-10">
+                <p className="label-mono text-inverse-accent">A clear next step</p>
+                <p className="mt-2 text-2xl font-semibold tracking-tight">Turn findings into an action plan.</p>
+                <p className="mt-2 text-sm text-inverse-muted">Review each proposed change before it reaches your data.</p>
+              </div>
+            </div>
+          </Section>
+
           <Section id="principles" title="Principles">
             <ol className="grid gap-px overflow-hidden rounded-md border border-line bg-line sm:grid-cols-2">
               {[
                 ["Exact over impressive", "Real counts, real identifiers, real states. No vague scores."],
                 ["Lines, not boxes", "Hairlines and alignment carry structure. Shadows only for things that float."],
-                ["One accent, sparingly", "Signal blue marks the primary action and where you are. The rest is ink on paper."],
+                ["One accent, sparingly", "Teal marks the primary action and where you are. The rest is navy ink on paper."],
                 ["Data is set in mono", "Anything a machine produced is monospaced, so data never blends into prose."],
                 ["Inform, never alarm", "Red means destructive or failed, not 'scary'. We state facts plainly."],
               ].map(([title, body], i) => (

@@ -14,7 +14,7 @@ Saniti touches the most sensitive data a company has. The interface should feel 
 
 1. **Exact over impressive.** Show real counts, real identifiers, real states. No decorative charts, no vague "risk scores" without the numbers behind them.
 2. **Structure with lines, not boxes.** Hairline rules, aligned columns and whitespace carry the layout. Shadows only for things that float (menus, dialogs).
-3. **One accent, used sparingly.** Steel blue marks the primary action and the current location. Everything else is ink on paper. Semantic colours appear only when they mean something.
+3. **One accent, used sparingly.** Teal marks the primary action and the current location. Everything else is navy ink on paper. Semantic colours appear only when they mean something.
 4. **Data is set in mono.** Anything a machine produced (table and column names, paths, hashes, IDs, PII type codes) is monospaced, so readers can tell data from prose at a glance.
 5. **Never alarm, always inform.** We describe exposure plainly. Red is for destructive actions and real failures, not for marketing fear.
 
@@ -78,41 +78,41 @@ All colours are tokens. Apps never use raw hex or Tailwind's default palette (`b
 
 | Token | Light | Dark | Use |
 |---|---|---|---|
-| `paper` | `#F8F9FA` | `#0E1116` | page background (near-neutral grey) |
-| `surface` | `#FFFFFF` | `#151920` | cards, tables, inputs, sidebar |
-| `sunken` | `#F0F2F5` | `#090B0E` | table header row, code blocks, wells |
-| `line` | `#E1E5EA` | `#262C35` | hairlines, card borders, row dividers |
-| `line-strong` | `#808A97` | `#646E7C` | input/checkbox borders (must be visible) |
-| `ink` | `#111827` | `#EEF0F3` | primary text |
-| `ink-2` | `#333D4B` | `#CBD0D7` | secondary text |
-| `muted` | `#5A6472` | `#9AA3AE` | labels, captions, metadata |
-| `faint` | `#8C95A1` | `#737C88` | placeholders, disabled. **Never for readable text.** |
+| `paper` | `#F6F8F9` | `#0B1824` | page background (cool off-white / deep navy) |
+| `surface` | `#FFFFFF` | `#122437` | cards, tables, inputs, sidebar |
+| `sunken` | `#EDF2F4` | `#07131E` | table header row, code blocks, wells |
+| `line` | `#DCE5E8` | `#263B4C` | hairlines, card borders, row dividers |
+| `line-strong` | `#778A92` | `#647D8C` | input/checkbox borders (must be visible) |
+| `ink` | `#091F38` | `#F3F7F7` | primary text |
+| `ink-2` | `#294158` | `#CDDCE1` | secondary text |
+| `muted` | `#536879` | `#A2B5BD` | labels, captions, metadata |
+| `faint` | `#82949F` | `#718995` | placeholders, disabled. **Never for readable text.** |
 
-### Brand: steel blue
+### Brand: navy and teal
 
 | Token | Light | Dark | Use |
 |---|---|---|---|
-| `accent` | `#2B5590` | `#7FA7DC` | primary button, links, active nav, focus ring |
-| `accent-ink` | `#FFFFFF` | `#0A1424` | text on `accent` |
-| `accent-soft` | `#EAF0F8` | `#142033` | selected row, active nav background |
+| `accent` | `#006D6A` | `#5DD4CD` | primary button, links, active nav, focus ring |
+| `accent-ink` | `#FFFFFF` | `#062727` | text on `accent` |
+| `accent-soft` | `#E2F3F1` | `#103B40` | selected row, active nav background |
 
-Steel blue: the colour buyers already trust for security and banking, deliberately muted (not electric) and used sparingly. It is a **signal**, not a fill: one primary button per view, links, the current location, and small highlights. Never large blue backgrounds, never blue body text.
+The logo's navy (`#091F38`) anchors ink and emphasis bands. Its original teal (`#00AAA5`) appears in the mark and on navy bands; `accent` uses a darker teal in light UI so button text and links pass AA. It is a **signal**, not a fill: one primary button per view, links, the current location, and small highlights. Avoid large teal backgrounds or teal body text.
 
 ### Inverse bands
 
 | Token | Light | Dark | Use |
 |---|---|---|---|
-| `inverse` | `#121820` | `#181E27` | graphite emphasis sections on the landing site |
-| `inverse-ink` | `#F8F9FA` | `#EEF0F3` | text on `inverse` |
-| `inverse-muted` | `#A7AFBA` | `#A7AFBA` | secondary text on `inverse` |
-| `inverse-accent` | `#8FB3E8` | `#8FB3E8` | blue on `inverse` (eyebrows, numbers, links) |
-| `inverse-line` | `#2A313C` | `#2A313C` | hairlines on `inverse` |
+| `inverse` | `#091F38` | `#091F38` | logo navy emphasis sections on the landing site |
+| `inverse-ink` | `#F6F8F9` | `#F3F7F7` | text on `inverse` |
+| `inverse-muted` | `#A7BAC5` | `#A7BAC5` | secondary text on `inverse` |
+| `inverse-accent` | `#00AAA5` | `#00AAA5` | original logo teal on `inverse` (eyebrows, numbers, links) |
+| `inverse-line` | `#294158` | `#294158` | hairlines on `inverse` |
 
 At most two inverse bands per page (e.g. the deadline and the final call to action). The dashboard doesn't use them. They print as plain light sections.
 
 ### Semantic
 
-Each has a strong colour (text, icons, borders) and a `-soft` background for badges and banners. Text in the strong colour on its soft background passes AA. **Info is cyan (`#0E7490`, hue ≈192°)**, well away from the steel-blue accent (≈215°, low saturation), so a notice never looks like a button. Danger is crimson and warning is ochre.
+Each has a strong colour (text, icons, borders) and a `-soft` background for badges and banners. Text in the strong colour on its soft background passes AA. **Info is blue (`#2C6097` in light mode)**, distinct from the teal brand accent, so a notice never looks like a button. Danger is crimson and warning is ochre.
 
 | Token | Meaning |
 |---|---|
@@ -256,7 +256,9 @@ Import `@saniti/design/print.css` after the theme.
 
 ## 15. Logo and wordmark
 
-Placeholder until a mark is designed: the word **saniti** in lowercase IBM Plex Sans 600, `tracking-tight`, in `ink`. No icon. Minimum clear space = the height of the "s". Don't recolour, outline, add effects or set it in another font.
+The app icon is `src/saniti-app-icon.svg`: a white and teal S-shaped mark with pixel squares on a rounded navy square. Use the original asset, including its colours and clear space; never recolour, outline or add effects. When paired with the lowercase **saniti** word, set the word in IBM Plex Sans 600, `tracking-tight`, in `ink`. Keep at least the height of the word's "s" as clear space around the lockup.
+
+Use this same icon as the favicon in light and dark browser themes. Its navy background gives the white and teal mark a consistent contrast in both. Browser favicons follow the browser's theme, which may differ from an in-page theme switcher. Declare the SVG icon explicitly; apps may also provide a matching `.ico` fallback. Set the browser theme colour to `paper` for the matching light and dark system themes.
 
 ---
 
